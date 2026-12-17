@@ -1,0 +1,213 @@
+/* ===== 기본 설정 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 1440px;              /* 데스크탑 기준 고정 너비 */
+    margin: 0 auto;
+    font-family: "Malgun Gothic", sans-serif;
+    background-color: white;
+    color: #111;
+}
+
+img {
+    display: block;
+}
+
+/* ===== 1. 헤더 ===== */
+header {
+    height: 150px;
+    background-color: #12a05a;
+    color: white;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 56px;
+    line-height: 1.05;
+}
+
+header p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ===== 2. 인물 사진 + 명언 ===== */
+.intro {
+    position: relative;         /* 안쪽 초록 박스 위치의 기준 */
+    height: 620px;
+    display: flex;
+}
+
+.intro img {
+    width: 580px;
+    height: 620px;
+    object-fit: cover;
+}
+
+.quote {
+    padding: 50px 60px;
+    font-size: 36px;
+    line-height: 1.4;
+    font-weight: bold;
+}
+
+.green-box {
+    position: absolute;
+    left: 580px;
+    right: 0;
+    bottom: 0;                  /* 인물 사진 맨 아래와 딱 맞춤 */
+    padding: 30px 60px;
+    background-color: #12a05a;
+    color: white;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+/* ===== 3. 인물 소개 ===== */
+.profile {
+    position: relative;
+    height: 900px;
+}
+
+.name-en {
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 84px;
+    color: #12a05a;
+}
+
+.sketch {
+    position: absolute;
+    top: 130px;
+    left: 500px;
+    width: 340px;
+}
+
+.person {
+    position: absolute;
+    top: 180px;
+    left: 0;
+    width: 700px;
+}
+
+.profile-text {
+    position: absolute;
+    top: 60px;
+    left: 860px;
+    width: 540px;
+}
+
+.profile-text h3 {
+    font-size: 52px;
+    margin-bottom: 10px;
+}
+
+.years {
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.green {
+    color: #12a05a;
+}
+
+.red {
+    color: #e60012;
+}
+
+.profile-text p {
+    font-size: 24px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.profile-text .years {
+    font-size: 46px;
+    line-height: 1.2;
+}
+
+/* ===== 4, 5. 변천사 (병 / 캔) ===== */
+.history {
+    position: relative;
+    overflow: hidden;
+    height: 800px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bottles {
+    background-image: url("img6.png");
+    background-size: cover;
+}
+
+.cans {
+    background-image: url("img7.png");
+    background-size: 100% auto;
+}
+
+.history img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1440px;
+}
+
+.bottles img {
+    top: -110px;                /* 병 사진을 위로 올림 */
+}
+
+.cans img {
+    top: 50px;
+}
+
+/* 연도 글씨: 각 병/캔의 가운데에 오도록 left 값(%)으로 위치를 맞춤 */
+.years-list {
+    list-style: none;
+}
+
+.years-list li {
+    position: absolute;
+    transform: translateX(-50%);   /* 글씨 가운데를 기준으로 정렬 */
+    font-size: 30px;
+    font-weight: bold;
+    color: #444;
+    text-shadow: 0 0 6px white;
+}
+
+/* 병 연도 (6개) */
+.bottles .years-list li {
+    top: 725px;
+}
+.bottles li:nth-child(1) { left: 11.2%; }
+.bottles li:nth-child(2) { left: 27%; }
+.bottles li:nth-child(3) { left: 42.3%; }
+.bottles li:nth-child(4) { left: 57.7%; }
+.bottles li:nth-child(5) { left: 73%; }
+.bottles li:nth-child(6) { left: 87.7%; }
+
+/* 캔 연도 (7개) */
+.cans .years-list li {
+    top: 680px;
+}
+.cans li:nth-child(1) { left: 9.2%; }
+.cans li:nth-child(2) { left: 23.1%; }
+.cans li:nth-child(3) { left: 36.6%; }
+.cans li:nth-child(4) { left: 49.9%; }
+.cans li:nth-child(5) { left: 63.3%; }
+.cans li:nth-child(6) { left: 76.9%; }
+.cans li:nth-child(7) { left: 90.7%; }
